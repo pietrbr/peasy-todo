@@ -71,14 +71,14 @@
 %Description: Creates a todo note with the number and information
 %Parameter: TODO note
 \newcommand{\todo}[1]{%
-	\todoii{#1}{#1}\unskip%
+	\todoii{#1}{#1}\ifvmode\else\unskip\fi%
 }
 
 %Command: todoi
 %Description: Creates a todo note with just a number
 %Parameters: [1] the information to show at the list
 \newcommand{\todoi}[1]{%
-	\todoii{}{#1}\unskip%
+	\todoii{}{#1}\ifvmode\else\unskip\fi%
 }
 
 %Command: todoii
@@ -99,7 +99,7 @@
 %Description: Creates a done note with the number and information
 %Parameter: DONE note
 \newcommand{\done}[1]{%
-	\todoii[blue]{#1}{#1}\unskip%
+	\todoii[blue]{#1}{#1}\ifvmode\else\unskip\fi%
 }
 
 
